@@ -66,6 +66,8 @@ Note that some items may be required for multiple tracked tasks. The need column
 
 If the player has enough of the item, the drop down will contain the grade of the item, and some basic information about where the item can be acquired in-game. However, if the player still needs some number of the item, in addition to the location and grade information, there may be one or more drop downs containing information about possible trades one could make to procure the item.
 
+![Task List](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_4.PNG)
+
 ### Recommended and Other Trades
 
 Within the items needed list, if there are applicable trades for a given item, they will be categorized into **Recommended Trades** and **Other Trades**.
@@ -83,10 +85,6 @@ Trades are listed as clickable buttons, and if clicked, a trade task describing 
 **Other Trades**
 
 Trades listed in this drop down are filtered out of the recommended trades because they do not meet both of the criteria for being "recommended". Trades in this list are not clickable, however if you DO want to track a trade task for one of these trades, they can be selected manually from the **Procurement Task Selector**
-
-Here's a few more example screen shots displaying this functionality:
-
-![Task List](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_4.PNG)
 
 ![Items Needed](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_5.PNG)
 
