@@ -4,6 +4,8 @@
 
 On the [Releases](https://github.com/controllerface/EDEPS/releases) page, find the latest release (which should be the first one listed) and click the EDEPS.zip link to download the application.
 
+Download and unzip this file anywhere you choose on your local disk. 
+
 The distribution zip contains the .jar file, a /lib directory, and a /bin directory. There are two options for running the application:
 1. Double click the jar (or use java -jar to run from the command line)
 2. open the /bin folder, and double click (or run from the command line) the EDEPS.bat file
