@@ -5,7 +5,7 @@
 
 _Short note about terminology:_
 
-_In this guide, I will generally use the term "task" to refer to some task you can do in game. In general, you can consider completing a task a synonymous with "crafting something". In common vernacular, both in E:D and other games, one will say something like "I crafted a G5 efficient beam Laser mod". In this guide, I will generally describe performing a crafting process like this using the more abstract term of "performing a task". I find this helps convey the intent of the app a little better, since you can perform"crafting" tasks to mod a weapon, or synthesize something, but also perform an "unlock" task to unlock a weapons at a tech broker, or a "trade" task to trade one material for another._
+_In this guide, I will generally use the term "task" to refer to some task you can do in game. In general, you can consider completing a task as synonymous with "crafting something". In common vernacular, one will say something like "I crafted a G5 efficient beam Laser mod". In this guide, I will generally describe performing a crafting process like this using the more abstract term of "performing a task". I find this helps convey the intent of the app a little better, since you can perform "crafting" tasks to modify a weapon, or synthesize ammo, but also perform an "unlock" task to unlock a weapons at a tech broker, or a "trade" task to trade one material for another. All of these processes are considered "tasks"_
 
 ***
 
@@ -96,7 +96,7 @@ Trade tasks affect the task and items needed lists in a slightly different way t
 
 Another special effect of trades is that they are taken into account in the task and items needed lists' when calculating and displaying the **progress indicators** of both tasks and items needed. Normally, these indicators only consider the materials in the player's inventory when determining progress. However, when there are pending trades, the outcomes of performing those trade tasks is included in the calculation. To indicate that pending trades are affecting the progress, the color changes slightly. If trades are being considered, but even with the trades the requirement is not met, the normally red indicator will be **faded red**. If trades are being considered, AND when including them, the item requirement would be met, the indicator will be a **faded purple** (a mix of red and blue) essentially indicating you CAN meet the requirement provided you perform the trades.
 
-Not that trade tasks themselves have a progress indicator, just as all other tasks, which indicates whether or not you have enough materials to complete the trade. Used together with the recommended trades, these tools should help to ensure you can plan appropriately for your engineering endeavors! :-)
+Note that trade tasks themselves have a progress indicator, just as all other tasks, which indicates whether or not you have enough materials to complete the trade. Used together with the recommended trades, these tools should help to ensure you can plan appropriately for your engineering endeavors! :-)
 
 Note that the next screens show the effect of deselecting the Procurements check box near the top of the tab, hiding the Procurement Selector. You can hide up to 2 of the 3 sections of this tab which causes the remaining sections to expand into the free space. This is especially useful once you have selected a large number of tasks and trades, and only need to focus on the Items Needed list to get a quick "at a glance" view of what you still need to acquire.
 
