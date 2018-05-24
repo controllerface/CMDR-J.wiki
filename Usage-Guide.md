@@ -39,13 +39,13 @@ Here's an example of an expanded module drop-down:
 
 Now, the real "meat" of this application is on the second main tab, which is the **Procurement Tasks** tab. By default, this tab is broken into three vertical sections. 
 
-The top section is the **Procurement Task Selector**. This section consists of a tree hierarchy on the left that contains grouped task categories representing all the **procurement task types** that one can track. On the right, a list of possible **procurement tasks** of a selected type is displayed. These tasks have a large **+** button, which will add the task to your list of currently tracked tasks. Similarly to the module drop-downs (and you will find, many other UI elements in this app), the name of a given task can be clicked to expand a drop down, showing the effects of the task and the costs (materials and/or commodities) one must possess in order to complete it. Each task will also have a progress bar indicating the relative progress you have made toward completing the task at least once. If you can complete the task, the bar will be **completely full**, and **blue** in color. If you do not have enough materials to complete the task, the bar will be **partially full** and **red** in color. If you hover over a task, either while expanded or retracted, you will see information about the the item you need, or a count of the number of times you can complete the task.
-
-Here are a few example screenshots showing the features of the **Procurement Task Selector**:
-
 ![Procurement Task Selector](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_1.PNG)
 
+The top section is the **Procurement Task Selector**. This section consists of a tree hierarchy on the left that contains grouped task categories representing all the **procurement task types** that one can track. On the right, a list of possible **procurement tasks** of a selected type is displayed. These tasks have a large **+** button, which will add the task to your list of currently tracked tasks. 
+
 ![Procurement Task Type](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_2.PNG)
+
+Similarly to the module drop-downs (and you will find, many other UI elements in this app), the name of a given task can be clicked to expand a drop down, showing the effects of the task and the costs (materials and/or commodities) one must possess in order to complete it. Each task will also have a progress bar indicating the relative progress you have made toward completing the task at least once. If you can complete the task, the bar will be **completely full**, and **blue** in color. If you do not have enough materials to complete the task, the bar will be **partially full** and **red** in color. If you hover over a task, either while expanded or retracted, you will see information about the the item you need, or a count of the number of times you can complete the task.
 
 ![Procurement Tasks](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_3.PNG)
 
