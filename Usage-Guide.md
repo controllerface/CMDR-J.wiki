@@ -66,6 +66,8 @@ Note that some items may be required for multiple tracked tasks. The need column
 
 If the player has enough of the item, the drop down will contain the grade of the item, and some basic information about where the item can be acquired in-game. However, if the player still needs some number of the item, in addition to the location and grade information, there may be one or more drop downs containing information about possible trades one could make to procure the item.
 
+Here is an example showing the result of selecting the G4 Overcharged Beam Laser Modification task. Note the modification task in the center list, and the calculated costs of that task in the bottom list:
+
 ![Task List](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_4.PNG)
 
 ### Recommended and Other Trades
