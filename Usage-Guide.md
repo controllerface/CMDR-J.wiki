@@ -90,3 +90,20 @@ Here's a few more example screen shots displaying this functionality:
 
 ![Items Needed](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_5.PNG)
 
+## Trade Tasks
+
+Trade tasks affect the task and items needed lists in a slightly different way than other tasks, and to indicate their "special case" status, **the text describing a trade is a dark orange**. This helps to make it easy to see which tasks are trades, compared to all other tasks (note: trade task types in the procurement selector tree are also displayed in this color).
+
+Another special effect of trades is that they are taken into account in the task and items needed lists' when calculating and displaying the **progress indicators** of both tasks and items needed. Normally, these indicators only consider the materials in the player's inventory when determining progress. However, when there are pending trades, the outcomes of performing those trade tasks is included in the calculation. To indicate that pending trades are affecting the progress, the color changes slightly. If trades are being considered, but even with the trades the requirement is not met, the normally red indicator will be **faded red**. If trades are being considered, AND when including them, the item requirement would be met, the indicator will be a **faded purple** (a mix of red and blue) essentially indicating you CAN meet the requirement provided you perform the trades.
+
+Not that trade tasks themselves have a progress indicator, just as all other tasks, which indicates whether or not you have enough materials to complete the trade. Used together with the recommended trades, these tools should help to ensure you can plan appropriately for your engineering endeavors! :-)
+
+Note that the next screens show the effect of deselecting the Procurements check box near the top of the tab, hiding the Procurement Selector. You can hide up to 2 of the 3 sections of this tab which causes the remaining sections to expand into the free space. This is especially useful once you have selected a large number of tasks and trades, and only need to focus on the Items Needed list to get a quick "at a glance" view of what you still need to acquire.
+
+Here's a few more screens showing how trades affect the UI:
+
+![Recommended Trades](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_6.PNG) 
+
+![Trade Task](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_7.PNG) 
+
+COMING SOON :: Inventory Panel
