@@ -6,7 +6,10 @@ On the [Releases](https://github.com/controllerface/EDEPS/releases) page, find t
 
 Download and unzip this file anywhere you choose on your local disk. There is no "installer" at the moment, but I may look into one if it makes sense. Right now though, I don't see a real need for one.
 
-The distribution zip contains the .jar file, a /lib directory, and a /bin directory. There are two options for running the application:
+The distribution zip contains the .jar file, a /lib directory, and a /bin directory themselves inside an /EDEPS directory. You do not strictly _need _to keep them in the EDEPS directory, but they must be in the same positions relative to each other to work correctly.
+
+There are two options for running the application:
+
 1. Double click the jar (or use java -jar to run from the command line)
 2. open the /bin folder, and double click (or run from the command line) the EDEPS.bat file
 
