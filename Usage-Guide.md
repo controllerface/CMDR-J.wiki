@@ -17,7 +17,7 @@ Here's an example of this first panel:
 
 ![Ship Statistics](https://github.com/controllerface/EDEPS/blob/gh-pages/loadout_1.PNG)
 
-The second, third, and fourth sub-panels are the **Core Internals**, **Core Internals**, and **Hardpoints** respectively. These panels show the modules currently installed in your ship. The modules are displayed in tables with two columns. The left column contains the name of the slot, and the right column contains the name, and if installed, the modification and experimental effects for the module. Modifications appear in dark orange text, experimental effects in dark yellow
+The second, third, and fourth sub-panels are the **Core Internals**, **Optional Internals**, and **Hardpoints** respectively. These panels show the modules currently installed in your ship. The modules are displayed in tables with two columns. The left column contains the name of the slot, and the right column contains the name, and if installed, the modification and experimental effects for the module. Modifications appear in dark orange text, experimental effects in dark yellow
 
 Here's some examples of each of the module panels:
 
