@@ -8,13 +8,13 @@ It is worth mentioning that the app itself is generally expected to be run on a 
 
 When you first open the app, you should see a window with details about your current ship. If you are not currently running the game, you will see the information about whatever ship you were in when you last closed the game. This is the **Ship Loadout** tab. The loadout tab has 4 sub-tabs, the first of which, the **Ship Statistics** tab, is selected by default.
 
-Here's an example of this first panel:
+**Here's an example of this first panel:**
 
 ![Ship Statistics](https://github.com/controllerface/EDEPS/blob/gh-pages/loadout_1.PNG)
 
 The second, third, and fourth sub-panels are the **Core Internals**, **Optional Internals**, and **Hardpoints** respectively. These panels show the modules currently installed in your ship. The modules are displayed in tables with two columns. The left column contains the name of the slot, and the right column contains the name of the module, and if installed, the modification and experimental effects for the module. Modifications appear in dark orange text, experimental effects in dark yellow
 
-Here's some examples of each of the module panels:
+**Here's some examples of each of the module panels:**
 
 ![Core Internals](https://github.com/controllerface/EDEPS/blob/gh-pages/loadout_2.PNG)
 
@@ -26,7 +26,7 @@ The text of the module name is a collapsible, **drop-down panel** that when clic
 
 Modification and experimental effects will typically modify the stock characteristics of a module. In this pane, any stats that are modified this way will be highlighted in a color depending on whether the effect is **positive (blue)** or **negative (red)**. If you hover over a modified effect, you will see a tool tip showing the stock value.
 
-Here's an example of an expanded module drop-down:
+**Here's an example of an expanded module drop-down:**
 
 ![Expanded Hardpoint](https://github.com/controllerface/EDEPS/blob/gh-pages/loadout_5.PNG)
 
@@ -61,7 +61,7 @@ Note that some items may be required for multiple tracked tasks. The need column
 
 If the player has enough of the item, the drop down will contain the grade of the item, and some basic information about where the item can be acquired in-game. However, if the player still needs some number of the item, in addition to the location and grade information, there may be one or more drop downs containing information about possible trades one could make to procure the item.
 
-Here is an example showing the result of selecting the G4 Overcharged Beam Laser Modification task. Note the modification task in the center list, and the calculated costs of that task in the bottom list:
+**Here is an example showing the result of selecting the G4 Overcharged Beam Laser Modification task. Note the modification task in the center list, and the calculated costs of that task in the bottom list:**
 
 ![Task List](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_4.PNG)
 
@@ -95,7 +95,7 @@ Note that trade tasks themselves have a progress indicator, just as all other ta
 
 Note that the next screens show the effect of deselecting the Procurements check box near the top of the tab, hiding the Procurement Selector. You can hide up to 2 of the 3 sections of this tab which causes the remaining sections to expand into the free space. This is especially useful once you have selected a large number of tasks and trades, and only need to focus on the Items Needed list to get a quick "at a glance" view of what you still need to acquire.
 
-Here's a few more screens showing how trades affect the UI:
+**Here's a few more screens showing how trades affect the UI:**
 
 ![Recommended Trades](https://github.com/controllerface/EDEPS/blob/gh-pages/proc_6.PNG) 
 
