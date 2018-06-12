@@ -9,6 +9,12 @@ _In this guide, I will generally use the term "task" to refer to some task you c
 
 ***
 
+# Getting Started
+
+Follow the instructions in the installation guide to get up and running.
+
+It is worth mentioning that the app itself is generally expected to be run on a second monitor with the window "snapped" (in Windows 10 parlance) to one half of the screen. This is my personal preference for window location and as I have not had much feedback (yet) on this configuration, I have not been thoroughly testing other configurations. That being said, the UI elements will resize correctly to fit the dimensions of the window itself. At a minimum, the UI should look acceptable in the left or right half of a 1920 x 1080 monitor.
+
 # Ship Loadout Tab
 
 When you first open the app, you should see a window with details about your current ship. If you are not currently running the game, you will see the information about whatever ship you were in when you last closed the game. This is the **Ship Loadout** tab. The loadout tab has 4 sub-tabs, the first of which, the **Ship Statistics** tab, is selected by default.
