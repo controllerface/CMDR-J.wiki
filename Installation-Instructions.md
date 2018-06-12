@@ -10,8 +10,8 @@ The distribution zip contains the a /lib directory, and a /bin directory themsel
 
 There are two options for running the application:
 
-1. Double click the EDEPS.jar file within the /lib directory
-2. open the /bin folder, and double click the EDEPS.bat file
+1. Double click the **EDEPS.jar** file within the **/lib** directory
+2. Double click the **EDEPS.bat** file within the **/bin** folder
 
 Simply running the jar is typically easiest, and in most cases should be fine. However, if you wish to debug any crash errors, running from the batch file will open console window in addition to the main UI that will contain some message and output from the app as well as any exceptions should the app crash for some reason.
 
