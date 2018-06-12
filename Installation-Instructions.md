@@ -1,6 +1,6 @@
 ### Requirements:
-* Java 8 (or later)
-* Elite Dangerous
+* **Java 8 (or later)**
+* **Elite: Dangerous (PC)**
 
 On the [Releases](https://github.com/controllerface/EDEPS/releases) page, find the latest release (which should be the first one listed) and click the EDEPS.zip link to download the application.
 
