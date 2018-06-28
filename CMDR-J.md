@@ -1,4 +1,4 @@
-Elite Dangerous Engineering Procurement System (EDEPS) (Working Title) is a companion application for Elite: Dangerous. While originally envisioned as solely an engineering focused app, it has now grown a bit to incorporate other functionality and there are more non-engineering features being worked on. As such, it really will need a better name (add any thoughts on what this might be [here](https://github.com/controllerface/EDEPS/issues/13) if you have any ideas)
+Commander Journal (CMDR J) is a companion application for Elite: Dangerous.
 
 ***
 
